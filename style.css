@@ -58,3 +58,87 @@ a:hover {
     text-decoration: underline;
     color: #d35400;
 }
+
+#contact-modal {
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+#contact-modal div {
+    color: #333;
+}
+
+#contact-modal input, #contact-modal textarea {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+    box-sizing: border-box;
+}
+
+header {
+    margin-bottom: 20px;
+}
+
+.header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;           
+    flex-wrap: wrap;               
+}
+
+#theme-toggle {
+    padding: 8px 15px;
+    cursor: pointer;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    background-color: #eee;
+    font-size: 14px;
+    transition: background 0.3s;
+}
+
+#theme-toggle:hover {
+    background-color: #ddd;
+}
+
+h1 {
+    margin: 0;
+}
+
+body.dark-mode {
+    background-color: #121212; 
+    color: #e0e0e0;           
+}
+
+body.dark-mode main {
+    background-color: #1e1e1e;
+    color: #e0e0e0;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+}
+
+body.dark-mode section li {
+    background: #252525;   
+    border-left-color: #bb86fc; 
+}
+
+body.dark-mode h2 {
+    color: #bb86fc;
+    border-bottom-color: #333;
+}
+
+body.dark-mode h1 {
+    color: #ffffff;
+    border-bottom-color: #333;
+}
+
+body.dark-mode .comment-item {
+    background-color: #252525 !important;
+    color: #e0e0e0;
+    border-left: 3px solid #bb86fc;
+    border-bottom: 1px solid #333;
+}
+
+body.dark-mode .comment-item strong {
+    color: #bb86fc;
+}
